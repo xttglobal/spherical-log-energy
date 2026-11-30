@@ -1,6 +1,6 @@
 # Spherical logarithmic energy is at least the Brauchart–Hardin–Saff prediction minus a constant
 
-Paper: *Spherical logarithmic energy is at least the Brauchart–Hardin–Saff prediction minus a constant* (link to be added).
+Paper: *Spherical logarithmic energy is at least the Brauchart–Hardin–Saff prediction minus a constant* ([doi:10.5281/zenodo.24700039](https://doi.org/10.5281/zenodo.24700039)).
 
 Julius Chandler, XTT. The results, proofs and Lean formalisation in the paper and in this repository were produced by AI systems in research directed by the author at XTT.
 

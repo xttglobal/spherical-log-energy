@@ -17,3 +17,14 @@ keywords:
   - "triangular lattice"
   - "Voronoi cells"
   - "interval arithmetic"
+preferred-citation:
+  type: unpublished
+  title: "Spherical logarithmic energy is at least the Brauchart–Hardin–Saff prediction minus a constant"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  doi: "10.5281/zenodo.24700039"
+  url: "https://doi.org/10.5281/zenodo.24700039"
+  year: 2026
