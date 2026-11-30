@@ -1,0 +1,17 @@
+/-
+Copyright (c) 2026 XTT. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+-/
+import NodeSlots86
+namespace Smale7.C07
+set_option maxRecDepth 32768
+set_option maxHeartbeats 0
+theorem projection86valid768 : ∀ t : Fin 16, projectionCheck weightedLookup sectorLookup nodeMap86 (837+t.val) = true := by decide +kernel
+theorem projection86valid784 : ∀ t : Fin 16, projectionCheck weightedLookup sectorLookup nodeMap86 (853+t.val) = true := by decide +kernel
+theorem projection86valid800 : ∀ t : Fin 16, projectionCheck weightedLookup sectorLookup nodeMap86 (869+t.val) = true := by decide +kernel
+theorem projection86valid816 : ∀ t : Fin 16, projectionCheck weightedLookup sectorLookup nodeMap86 (885+t.val) = true := by decide +kernel
+theorem projection86valid832 : ∀ t : Fin 16, projectionCheck weightedLookup sectorLookup nodeMap86 (901+t.val) = true := by decide +kernel
+theorem projection86valid848 : ∀ t : Fin 16, projectionCheck weightedLookup sectorLookup nodeMap86 (917+t.val) = true := by decide +kernel
+theorem projection86valid864 : ∀ t : Fin 16, projectionCheck weightedLookup sectorLookup nodeMap86 (933+t.val) = true := by decide +kernel
+theorem projection86valid880 : ∀ t : Fin 16, projectionCheck weightedLookup sectorLookup nodeMap86 (949+t.val) = true := by decide +kernel
+end Smale7.C07

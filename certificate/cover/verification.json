@@ -1,0 +1,33 @@
+{
+  "status": "PASS_GLOBAL_SECTOR_COVER",
+  "complete": true,
+  "pending": 0,
+  "partition": {
+    "status": "PASS_PARTITION",
+    "rooted_at_full_domain": true,
+    "complete": true,
+    "counts": {
+      "S": 8668,
+      "P": 1779,
+      "M": 628,
+      "V": 51,
+      "Q": 6036,
+      "T": 171,
+      "L": 4
+    },
+    "pending": 0,
+    "numerical_bounds_replayed": false,
+    "scope": "exact partition, geometric exclusions and local containment only"
+  },
+  "replay": {
+    "status": "PASS_NUMERICAL_LEAVES",
+    "rows": 17337,
+    "positive_leaves": 6886,
+    "minimum_replayed_lower": 1.8039872875022064e-10
+  },
+  "analytic_inputs": [
+    "exact sector reference value and stationarity",
+    "reference-box curvature bound and uniform finite-margin error bound"
+  ],
+  "scope": "explicit sector inequality only"
+}

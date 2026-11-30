@@ -1,0 +1,8 @@
+{
+  "archived_build_with_relative_paths": [
+    "g++", "-O2", "-std=c++17", "-fno-fast-math", "-ffp-contract=off",
+    "inputs/sector_bounds.cpp", "-lflint", "-lmpfr", "-lgmp", "-o", "engine"
+  ],
+  "archived_search_with_relative_paths": ["./engine", "search", "10000000", "6000.0", "cover"],
+  "archived_numerical_replay_with_relative_paths": ["./engine", "replay", "cover.steps", "cover.replay.json"]
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "Spherical logarithmic energy is at least the Brauchart–Hardin–Saff prediction minus a constant: Lean formalisation"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/spherical-log-energy"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-01
+keywords:
+  - "logarithmic energy"
+  - "unit sphere"
+  - "renormalized energy"
+  - "triangular lattice"
+  - "Voronoi cells"
+  - "interval arithmetic"

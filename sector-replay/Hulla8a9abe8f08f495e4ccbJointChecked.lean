@@ -1,0 +1,433 @@
+/-
+Copyright (c) 2026 XTT. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+-/
+import Hulla8a9abe8f08f495e4ccbJointEndpoints
+import Hulla8a9abe8f08f495e4ccbJointArithmetic0
+import Hulla8a9abe8f08f495e4ccbJointArithmetic256
+import Hulla8a9abe8f08f495e4ccbJointArithmetic512
+import Hulla8a9abe8f08f495e4ccbJointArithmetic768
+import Hulla8a9abe8f08f495e4ccbJointArithmetic1024
+import Hulla8a9abe8f08f495e4ccbJointArithmetic1280
+import Hulla8a9abe8f08f495e4ccbJointArithmetic1536
+import Hulla8a9abe8f08f495e4ccbJointArithmetic1792
+import Hulla8a9abe8f08f495e4ccbJointArithmetic2048
+import Hulla8a9abe8f08f495e4ccbJointArithmetic2304
+import Hulla8a9abe8f08f495e4ccbJointArithmetic2560
+import Hulla8a9abe8f08f495e4ccbJointArithmetic2816
+import Hulla8a9abe8f08f495e4ccbJointArithmetic3072
+import Hulla8a9abe8f08f495e4ccbJointArithmetic3328
+import Hulla8a9abe8f08f495e4ccbJointArithmetic3584
+import Hulla8a9abe8f08f495e4ccbJointArithmetic3840
+import Hulla8a9abe8f08f495e4ccbJointArithmetic4096
+import Hulla8a9abe8f08f495e4ccbJointArithmetic4352
+import Hulla8a9abe8f08f495e4ccbJointArithmetic4608
+import Hulla8a9abe8f08f495e4ccbJointArithmetic4864
+import Hulla8a9abe8f08f495e4ccbJointArithmetic5120
+import Hulla8a9abe8f08f495e4ccbJointArithmetic5376
+import Hulla8a9abe8f08f495e4ccbJointArithmetic5632
+import Hulla8a9abe8f08f495e4ccbJointArithmetic5888
+import Hulla8a9abe8f08f495e4ccbJointArithmetic6144
+import Hulla8a9abe8f08f495e4ccbJointArithmetic6400
+import Hulla8a9abe8f08f495e4ccbJointArithmetic6656
+import Hulla8a9abe8f08f495e4ccbJointArithmetic6912
+import Hulla8a9abe8f08f495e4ccbJointArithmetic7168
+import Hulla8a9abe8f08f495e4ccbJointArithmetic7424
+import Hulla8a9abe8f08f495e4ccbJointArithmetic7680
+import Hulla8a9abe8f08f495e4ccbJointArithmetic7936
+import Hulla8a9abe8f08f495e4ccbJointArithmetic8192
+import Hulla8a9abe8f08f495e4ccbJointArithmetic8448
+import Hulla8a9abe8f08f495e4ccbJointArithmetic8704
+import Hulla8a9abe8f08f495e4ccbJointArithmetic8960
+import Hulla8a9abe8f08f495e4ccbJointArithmetic9216
+import Hulla8a9abe8f08f495e4ccbJointArithmetic9472
+import Hulla8a9abe8f08f495e4ccbJointArithmetic9728
+import Hulla8a9abe8f08f495e4ccbJointArithmetic9984
+import Hulla8a9abe8f08f495e4ccbJointArithmetic10240
+import Hulla8a9abe8f08f495e4ccbJointArithmetic10496
+import Hulla8a9abe8f08f495e4ccbJointArithmetic10752
+import Hulla8a9abe8f08f495e4ccbJointArithmetic11008
+import Hulla8a9abe8f08f495e4ccbJointArithmetic11264
+import Hulla8a9abe8f08f495e4ccbJointArithmetic11520
+import Hulla8a9abe8f08f495e4ccbJointArithmetic11776
+import Hulla8a9abe8f08f495e4ccbJointArithmetic12032
+import Hulla8a9abe8f08f495e4ccbJointArithmetic12288
+import Hulla8a9abe8f08f495e4ccbJointArithmetic12544
+import Hulla8a9abe8f08f495e4ccbJointArithmetic12800
+import Hulla8a9abe8f08f495e4ccbJointArithmetic13056
+import Hulla8a9abe8f08f495e4ccbJointArithmetic13312
+import Hulla8a9abe8f08f495e4ccbJointArithmetic13568
+import Hulla8a9abe8f08f495e4ccbJointArithmetic13824
+import Hulla8a9abe8f08f495e4ccbJointArithmetic14080
+import Hulla8a9abe8f08f495e4ccbJointArithmetic14336
+import Hulla8a9abe8f08f495e4ccbJointArithmetic14592
+import Hulla8a9abe8f08f495e4ccbJointArithmetic14848
+import Hulla8a9abe8f08f495e4ccbJointArithmetic15104
+import Hulla8a9abe8f08f495e4ccbJointArithmetic15360
+import Hulla8a9abe8f08f495e4ccbJointArithmetic15616
+import Hulla8a9abe8f08f495e4ccbJointArithmetic15872
+import Hulla8a9abe8f08f495e4ccbJointArithmetic16128
+import Hulla8a9abe8f08f495e4ccbJointArithmetic16384
+import Hulla8a9abe8f08f495e4ccbJointArithmetic16640
+import Hulla8a9abe8f08f495e4ccbJointArithmetic16896
+import Hulla8a9abe8f08f495e4ccbJointArithmetic17152
+import Hulla8a9abe8f08f495e4ccbJointArithmetic17408
+import Hulla8a9abe8f08f495e4ccbJointArithmetic17664
+import Hulla8a9abe8f08f495e4ccbJointArithmetic17920
+import Hulla8a9abe8f08f495e4ccbJointArithmetic18176
+import Hulla8a9abe8f08f495e4ccbJointArithmetic18432
+import Hulla8a9abe8f08f495e4ccbJointArithmetic18688
+import Hulla8a9abe8f08f495e4ccbJointArithmetic18944
+import Hulla8a9abe8f08f495e4ccbJointArithmetic19200
+import Hulla8a9abe8f08f495e4ccbJointArithmetic19456
+import Hulla8a9abe8f08f495e4ccbJointArithmetic19712
+import Hulla8a9abe8f08f495e4ccbJointArithmetic19968
+import Hulla8a9abe8f08f495e4ccbJointArithmetic20224
+import Hulla8a9abe8f08f495e4ccbJointArithmetic20480
+import Hulla8a9abe8f08f495e4ccbJointArithmetic20736
+import Hulla8a9abe8f08f495e4ccbJointArithmetic20992
+import Hulla8a9abe8f08f495e4ccbJointArithmetic21248
+import Hulla8a9abe8f08f495e4ccbJointArithmetic21504
+import Hulla8a9abe8f08f495e4ccbJointArithmetic21760
+import Hulla8a9abe8f08f495e4ccbJointArithmetic22016
+import Hulla8a9abe8f08f495e4ccbJointArithmetic22272
+import Hulla8a9abe8f08f495e4ccbJointArithmetic22528
+import Hulla8a9abe8f08f495e4ccbJointArithmetic22784
+import Hulla8a9abe8f08f495e4ccbJointArithmetic23040
+import Hulla8a9abe8f08f495e4ccbJointArithmetic23296
+import Hulla8a9abe8f08f495e4ccbJointArithmetic23552
+import Hulla8a9abe8f08f495e4ccbJointArithmetic23808
+import Hulla8a9abe8f08f495e4ccbJointArithmetic24064
+import Hulla8a9abe8f08f495e4ccbJointArithmetic24320
+import Hulla8a9abe8f08f495e4ccbJointArithmetic24576
+import Hulla8a9abe8f08f495e4ccbJointArithmetic24832
+import Hulla8a9abe8f08f495e4ccbJointArithmetic25088
+import Hulla8a9abe8f08f495e4ccbJointArithmetic25344
+import Hulla8a9abe8f08f495e4ccbJointArithmetic25600
+import Hulla8a9abe8f08f495e4ccbJointArithmetic25856
+import Hulla8a9abe8f08f495e4ccbJointArithmetic26112
+import Hulla8a9abe8f08f495e4ccbJointArithmetic26368
+import Hulla8a9abe8f08f495e4ccbJointArithmetic26624
+import Hulla8a9abe8f08f495e4ccbJointArithmetic26880
+import Hulla8a9abe8f08f495e4ccbJointArithmetic27136
+import Hulla8a9abe8f08f495e4ccbJointArithmetic27392
+import Hulla8a9abe8f08f495e4ccbJointArithmetic27648
+import Hulla8a9abe8f08f495e4ccbJointArithmetic27904
+import Hulla8a9abe8f08f495e4ccbJointArithmetic28160
+import Hulla8a9abe8f08f495e4ccbJointArithmetic28416
+import Hulla8a9abe8f08f495e4ccbJointArithmetic28672
+import Hulla8a9abe8f08f495e4ccbJointArithmetic28928
+import Hulla8a9abe8f08f495e4ccbJointArithmetic29184
+import Hulla8a9abe8f08f495e4ccbJointArithmetic29440
+import Hulla8a9abe8f08f495e4ccbJointArithmetic29696
+import Hulla8a9abe8f08f495e4ccbJointArithmetic29952
+import Hulla8a9abe8f08f495e4ccbJointArithmetic30208
+import Hulla8a9abe8f08f495e4ccbJointArithmetic30464
+import Hulla8a9abe8f08f495e4ccbJointArithmetic30720
+import Hulla8a9abe8f08f495e4ccbJointArithmetic30976
+import Hulla8a9abe8f08f495e4ccbJointArithmetic31232
+import Hulla8a9abe8f08f495e4ccbJointArithmetic31488
+import Hulla8a9abe8f08f495e4ccbJointArithmetic31744
+import Hulla8a9abe8f08f495e4ccbJointArithmetic32000
+import Hulla8a9abe8f08f495e4ccbJointArithmetic32256
+import Hulla8a9abe8f08f495e4ccbJointArithmetic32512
+import Hulla8a9abe8f08f495e4ccbJointArithmetic32768
+import Hulla8a9abe8f08f495e4ccbJointArithmetic33024
+import Hulla8a9abe8f08f495e4ccbJointArithmetic33280
+import Hulla8a9abe8f08f495e4ccbJointArithmetic33536
+import Hulla8a9abe8f08f495e4ccbJointArithmetic33792
+import Hulla8a9abe8f08f495e4ccbJointArithmetic34048
+import Hulla8a9abe8f08f495e4ccbJointArithmetic34304
+import Hulla8a9abe8f08f495e4ccbJointArithmetic34560
+import Hulla8a9abe8f08f495e4ccbJointArithmetic34816
+import Hulla8a9abe8f08f495e4ccbJointArithmetic35072
+import Hulla8a9abe8f08f495e4ccbJointArithmetic35328
+import Hulla8a9abe8f08f495e4ccbJointArithmetic35584
+import Hulla8a9abe8f08f495e4ccbJointArithmetic35840
+import Hulla8a9abe8f08f495e4ccbJointArithmetic36096
+import Hulla8a9abe8f08f495e4ccbJointArithmetic36352
+import Hulla8a9abe8f08f495e4ccbJointArithmetic36608
+import Hulla8a9abe8f08f495e4ccbJointArithmetic36864
+import Hulla8a9abe8f08f495e4ccbJointArithmetic37120
+import Hulla8a9abe8f08f495e4ccbJointArithmetic37376
+import Hulla8a9abe8f08f495e4ccbJointArithmetic37632
+import Hulla8a9abe8f08f495e4ccbJointArithmetic37888
+import Hulla8a9abe8f08f495e4ccbJointArithmetic38144
+import Hulla8a9abe8f08f495e4ccbJointArithmetic38400
+import Hulla8a9abe8f08f495e4ccbJointArithmetic38656
+import Hulla8a9abe8f08f495e4ccbJointArithmetic38912
+import Hulla8a9abe8f08f495e4ccbJointArithmetic39168
+import Hulla8a9abe8f08f495e4ccbJointArithmetic39424
+import Hulla8a9abe8f08f495e4ccbJointArithmetic39680
+import Hulla8a9abe8f08f495e4ccbJointArithmetic39936
+import Hulla8a9abe8f08f495e4ccbJointArithmetic40192
+import Hulla8a9abe8f08f495e4ccbJointArithmetic40448
+import Hulla8a9abe8f08f495e4ccbJointArithmetic40704
+import Hulla8a9abe8f08f495e4ccbJointArithmetic40960
+import Hulla8a9abe8f08f495e4ccbJointArithmetic41216
+import Hulla8a9abe8f08f495e4ccbJointArithmetic41472
+import Hulla8a9abe8f08f495e4ccbJointArithmetic41728
+import Hulla8a9abe8f08f495e4ccbJointArithmetic41984
+import Hulla8a9abe8f08f495e4ccbJointArithmetic42240
+import Hulla8a9abe8f08f495e4ccbJointArithmetic42496
+import Hulla8a9abe8f08f495e4ccbJointArithmetic42752
+import Hulla8a9abe8f08f495e4ccbJointArithmetic43008
+import Hulla8a9abe8f08f495e4ccbJointArithmetic43264
+import Hulla8a9abe8f08f495e4ccbJointArithmetic43520
+import Hulla8a9abe8f08f495e4ccbJointArithmetic43776
+import Hulla8a9abe8f08f495e4ccbJointArithmetic44032
+import Hulla8a9abe8f08f495e4ccbJointArithmetic44288
+import Hulla8a9abe8f08f495e4ccbJointArithmetic44544
+import Hulla8a9abe8f08f495e4ccbJointArithmetic44800
+import Hulla8a9abe8f08f495e4ccbJointArithmetic45056
+import Hulla8a9abe8f08f495e4ccbJointArithmetic45312
+import Hulla8a9abe8f08f495e4ccbJointArithmetic45568
+import Hulla8a9abe8f08f495e4ccbJointArithmetic45824
+import Hulla8a9abe8f08f495e4ccbJointArithmetic46080
+import Hulla8a9abe8f08f495e4ccbJointArithmetic46336
+import Hulla8a9abe8f08f495e4ccbJointArithmetic46592
+import Hulla8a9abe8f08f495e4ccbJointArithmetic46848
+import Hulla8a9abe8f08f495e4ccbJointArithmetic47104
+import Hulla8a9abe8f08f495e4ccbJointArithmetic47360
+import Hulla8a9abe8f08f495e4ccbJointArithmetic47616
+import Hulla8a9abe8f08f495e4ccbJointArithmetic47872
+import Hulla8a9abe8f08f495e4ccbJointArithmetic48128
+import Hulla8a9abe8f08f495e4ccbJointArithmetic48384
+import Hulla8a9abe8f08f495e4ccbJointArithmetic48640
+import Hulla8a9abe8f08f495e4ccbJointArithmetic48896
+import Hulla8a9abe8f08f495e4ccbJointArithmetic49152
+import Hulla8a9abe8f08f495e4ccbJointArithmetic49408
+import Hulla8a9abe8f08f495e4ccbJointArithmetic49664
+import Hulla8a9abe8f08f495e4ccbJointArithmetic49920
+import Hulla8a9abe8f08f495e4ccbJointArithmetic50176
+import Hulla8a9abe8f08f495e4ccbJointArithmetic50432
+import Hulla8a9abe8f08f495e4ccbJointArithmetic50688
+import Hulla8a9abe8f08f495e4ccbJointArithmetic50944
+import Hulla8a9abe8f08f495e4ccbJointArithmetic51200
+import Hulla8a9abe8f08f495e4ccbJointArithmetic51456
+import Hulla8a9abe8f08f495e4ccbJointArithmetic51712
+import Hulla8a9abe8f08f495e4ccbJointArithmetic51968
+import Hulla8a9abe8f08f495e4ccbJointArithmetic52224
+import Hulla8a9abe8f08f495e4ccbJointArithmetic52480
+import Hulla8a9abe8f08f495e4ccbJointArithmetic52736
+import Hulla8a9abe8f08f495e4ccbJointArithmetic52992
+import Hulla8a9abe8f08f495e4ccbJointArithmetic53248
+import Hulla8a9abe8f08f495e4ccbJointArithmetic53504
+import Hulla8a9abe8f08f495e4ccbJointArithmetic53760
+import Hulla8a9abe8f08f495e4ccbJointArithmetic54016
+import Hulla8a9abe8f08f495e4ccbJointArithmetic54272
+import Hulla8a9abe8f08f495e4ccbJointArithmetic54528
+import Hulla8a9abe8f08f495e4ccbJointArithmetic54784
+import Hulla8a9abe8f08f495e4ccbJointArithmetic55040
+import Hulla8a9abe8f08f495e4ccbJointArithmetic55296
+import Hulla8a9abe8f08f495e4ccbJointArithmetic55552
+import Hulla8a9abe8f08f495e4ccbJointArithmetic55808
+import Hulla8a9abe8f08f495e4ccbJointArithmetic56064
+import Hulla8a9abe8f08f495e4ccbJointArithmetic56320
+import Hulla8a9abe8f08f495e4ccbJointArithmetic56576
+import Hulla8a9abe8f08f495e4ccbJointArithmetic56832
+import Hulla8a9abe8f08f495e4ccbJointArithmetic57088
+import Hulla8a9abe8f08f495e4ccbJointArithmetic57344
+import Hulla8a9abe8f08f495e4ccbJointArithmetic57600
+import Hulla8a9abe8f08f495e4ccbJointArithmetic57856
+import Hulla8a9abe8f08f495e4ccbJointArithmetic58112
+import Hulla8a9abe8f08f495e4ccbJointArithmetic58368
+import Hulla8a9abe8f08f495e4ccbJointArithmetic58624
+import Hulla8a9abe8f08f495e4ccbJointArithmetic58880
+import Hulla8a9abe8f08f495e4ccbJointArithmetic59136
+import Hulla8a9abe8f08f495e4ccbJointArithmetic59392
+import Hulla8a9abe8f08f495e4ccbJointArithmetic59648
+import Hulla8a9abe8f08f495e4ccbJointArithmetic59904
+import Hulla8a9abe8f08f495e4ccbJointArithmetic60160
+import Hulla8a9abe8f08f495e4ccbJointArithmetic60416
+import Hulla8a9abe8f08f495e4ccbJointArithmetic60672
+import Hulla8a9abe8f08f495e4ccbJointArithmetic60928
+import Hulla8a9abe8f08f495e4ccbJointArithmetic61184
+import Hulla8a9abe8f08f495e4ccbJointArithmetic61440
+import Hulla8a9abe8f08f495e4ccbJointArithmetic61696
+import Hulla8a9abe8f08f495e4ccbJointArithmetic61952
+import Hulla8a9abe8f08f495e4ccbJointArithmetic62208
+import Hulla8a9abe8f08f495e4ccbJointArithmetic62464
+import Hulla8a9abe8f08f495e4ccbJointArithmetic62720
+import Hulla8a9abe8f08f495e4ccbJointArithmetic62976
+import Hulla8a9abe8f08f495e4ccbJointArithmetic63232
+import Hulla8a9abe8f08f495e4ccbJointArithmetic63488
+import Hulla8a9abe8f08f495e4ccbJointArithmetic63744
+import Hulla8a9abe8f08f495e4ccbJointArithmetic64000
+import Hulla8a9abe8f08f495e4ccbJointArithmetic64256
+import Hulla8a9abe8f08f495e4ccbJointArithmetic64512
+import Hulla8a9abe8f08f495e4ccbJointArithmetic64768
+import Hulla8a9abe8f08f495e4ccbJointArithmetic65024
+import Hulla8a9abe8f08f495e4ccbJointArithmetic65280
+import Hulla8a9abe8f08f495e4ccbJointArithmetic65536
+import Hulla8a9abe8f08f495e4ccbJointArithmetic65792
+import Hulla8a9abe8f08f495e4ccbJointArithmetic66048
+import Hulla8a9abe8f08f495e4ccbJointArithmetic66304
+import Hulla8a9abe8f08f495e4ccbJointArithmetic66560
+import Hulla8a9abe8f08f495e4ccbJointArithmetic66816
+import Hulla8a9abe8f08f495e4ccbJointArithmetic67072
+import Hulla8a9abe8f08f495e4ccbJointArithmetic67328
+import Hulla8a9abe8f08f495e4ccbJointArithmetic67584
+import Hulla8a9abe8f08f495e4ccbJointArithmetic67840
+import Hulla8a9abe8f08f495e4ccbJointArithmetic68096
+import Hulla8a9abe8f08f495e4ccbJointArithmetic68352
+import Hulla8a9abe8f08f495e4ccbJointArithmetic68608
+import Hulla8a9abe8f08f495e4ccbJointArithmetic68864
+import Hulla8a9abe8f08f495e4ccbJointArithmetic69120
+import Hulla8a9abe8f08f495e4ccbJointArithmetic69376
+import Hulla8a9abe8f08f495e4ccbJointArithmetic69632
+import Hulla8a9abe8f08f495e4ccbJointArithmetic69888
+import Hulla8a9abe8f08f495e4ccbJointArithmetic70144
+import Hulla8a9abe8f08f495e4ccbJointArithmetic70400
+import Hulla8a9abe8f08f495e4ccbJointArithmetic70656
+import Hulla8a9abe8f08f495e4ccbJointArithmetic70912
+import Hulla8a9abe8f08f495e4ccbJointArithmetic71168
+import Hulla8a9abe8f08f495e4ccbJointArithmetic71424
+import Hulla8a9abe8f08f495e4ccbJointArithmetic71680
+import Hulla8a9abe8f08f495e4ccbJointArithmetic71936
+import Hulla8a9abe8f08f495e4ccbJointArithmetic72192
+import Hulla8a9abe8f08f495e4ccbJointArithmetic72448
+import Hulla8a9abe8f08f495e4ccbJointArithmetic72704
+import Hulla8a9abe8f08f495e4ccbJointArithmetic72960
+import Hulla8a9abe8f08f495e4ccbJointArithmetic73216
+import Hulla8a9abe8f08f495e4ccbJointArithmetic73472
+import Hulla8a9abe8f08f495e4ccbJointArithmetic73728
+import Hulla8a9abe8f08f495e4ccbJointArithmetic73984
+import Hulla8a9abe8f08f495e4ccbJointArithmetic74240
+import Hulla8a9abe8f08f495e4ccbJointArithmetic74496
+import Hulla8a9abe8f08f495e4ccbJointArithmetic74752
+import Hulla8a9abe8f08f495e4ccbJointArithmetic75008
+import Hulla8a9abe8f08f495e4ccbJointArithmetic75264
+import Hulla8a9abe8f08f495e4ccbJointArithmetic75520
+import Hulla8a9abe8f08f495e4ccbJointArithmetic75776
+import Hulla8a9abe8f08f495e4ccbJointArithmetic76032
+import Hulla8a9abe8f08f495e4ccbJointArithmetic76288
+import Hulla8a9abe8f08f495e4ccbJointArithmetic76544
+import Hulla8a9abe8f08f495e4ccbJointArithmetic76800
+import Hulla8a9abe8f08f495e4ccbJointArithmetic77056
+import Hulla8a9abe8f08f495e4ccbJointArithmetic77312
+import Hulla8a9abe8f08f495e4ccbJointArithmetic77568
+import Hulla8a9abe8f08f495e4ccbJointArithmetic77824
+import Hulla8a9abe8f08f495e4ccbJointArithmetic78080
+import Hulla8a9abe8f08f495e4ccbJointArithmetic78336
+import Hulla8a9abe8f08f495e4ccbJointArithmetic78592
+import Hulla8a9abe8f08f495e4ccbJointArithmetic78848
+import Hulla8a9abe8f08f495e4ccbJointArithmetic79104
+import Hulla8a9abe8f08f495e4ccbJointArithmetic79360
+import Hulla8a9abe8f08f495e4ccbJointArithmetic79616
+import Hulla8a9abe8f08f495e4ccbJointArithmetic79872
+import Hulla8a9abe8f08f495e4ccbJointArithmetic80128
+import Hulla8a9abe8f08f495e4ccbJointArithmetic80384
+import Hulla8a9abe8f08f495e4ccbJointArithmetic80640
+import Hulla8a9abe8f08f495e4ccbJointArithmetic80896
+import Hulla8a9abe8f08f495e4ccbJointArithmetic81152
+import Hulla8a9abe8f08f495e4ccbJointArithmetic81408
+import Hulla8a9abe8f08f495e4ccbJointArithmetic81664
+import Hulla8a9abe8f08f495e4ccbJointArithmetic81920
+import Hulla8a9abe8f08f495e4ccbJointArithmetic82176
+import Hulla8a9abe8f08f495e4ccbJointArithmetic82432
+import Hulla8a9abe8f08f495e4ccbJointArithmetic82688
+import Hulla8a9abe8f08f495e4ccbJointArithmetic82944
+import Hulla8a9abe8f08f495e4ccbJointArithmetic83200
+import Hulla8a9abe8f08f495e4ccbJointArithmetic83456
+import Hulla8a9abe8f08f495e4ccbJointArithmetic83712
+import Hulla8a9abe8f08f495e4ccbJointArithmetic83968
+import Hulla8a9abe8f08f495e4ccbJointArithmetic84224
+import Hulla8a9abe8f08f495e4ccbJointArithmetic84480
+import Hulla8a9abe8f08f495e4ccbJointArithmetic84736
+import Hulla8a9abe8f08f495e4ccbJointArithmetic84992
+import Hulla8a9abe8f08f495e4ccbJointArithmetic85248
+import Hulla8a9abe8f08f495e4ccbJointArithmetic85504
+import Hulla8a9abe8f08f495e4ccbJointArithmetic85760
+import Hulla8a9abe8f08f495e4ccbJointArithmetic86016
+import Hulla8a9abe8f08f495e4ccbJointArithmetic86272
+import Hulla8a9abe8f08f495e4ccbJointArithmetic86528
+import Hulla8a9abe8f08f495e4ccbJointArithmetic86784
+import Hulla8a9abe8f08f495e4ccbJointArithmetic87040
+import Hulla8a9abe8f08f495e4ccbJointArithmetic87296
+import Hulla8a9abe8f08f495e4ccbJointArithmetic87552
+import Hulla8a9abe8f08f495e4ccbJointArithmetic87808
+import Hulla8a9abe8f08f495e4ccbJointArithmetic88064
+import Hulla8a9abe8f08f495e4ccbJointArithmetic88320
+import Hulla8a9abe8f08f495e4ccbJointArithmetic88576
+import Hulla8a9abe8f08f495e4ccbJointArithmetic88832
+import Hulla8a9abe8f08f495e4ccbJointArithmetic89088
+import Hulla8a9abe8f08f495e4ccbJointArithmetic89344
+import Hulla8a9abe8f08f495e4ccbJointArithmetic89600
+import Hulla8a9abe8f08f495e4ccbJointArithmetic89856
+import Hulla8a9abe8f08f495e4ccbJointArithmetic90112
+import Hulla8a9abe8f08f495e4ccbJointArithmetic90368
+import Hulla8a9abe8f08f495e4ccbJointArithmetic90624
+import Hulla8a9abe8f08f495e4ccbJointArithmetic90880
+import Hulla8a9abe8f08f495e4ccbJointArithmetic91136
+import Hulla8a9abe8f08f495e4ccbJointArithmetic91392
+import Hulla8a9abe8f08f495e4ccbJointArithmetic91648
+import Hulla8a9abe8f08f495e4ccbJointArithmetic91904
+import Hulla8a9abe8f08f495e4ccbJointArithmetic92160
+open Smale7 Smale7.C07 LeanCert.Core LeanCert.Engine SectorJet
+set_option maxHeartbeats 0
+set_option maxRecDepth 32768
+namespace SectorJet.Hulla8a9abe8f08f495e4ccbJoint
+
+theorem coverage : rangeOK test 2541 94840 := (joinRange (joinRange (joinRange (joinRange (joinRange (joinRange (joinRange (joinRange ok0 ok256) (joinRange ok512 (joinRange ok768 ok1024))) (joinRange (joinRange ok1280 (joinRange ok1536 ok1792)) (joinRange ok2048 (joinRange ok2304 ok2560)))) (joinRange (joinRange (joinRange ok2816 ok3072) (joinRange ok3328 (joinRange ok3584 ok3840))) (joinRange (joinRange ok4096 (joinRange ok4352 ok4608)) (joinRange ok4864 (joinRange ok5120 ok5376))))) (joinRange (joinRange (joinRange (joinRange ok5632 ok5888) (joinRange ok6144 (joinRange ok6400 ok6656))) (joinRange (joinRange ok6912 (joinRange ok7168 ok7424)) (joinRange ok7680 (joinRange ok7936 ok8192)))) (joinRange (joinRange (joinRange ok8448 (joinRange ok8704 ok8960)) (joinRange ok9216 (joinRange ok9472 ok9728))) (joinRange (joinRange ok9984 (joinRange ok10240 ok10496)) (joinRange ok10752 (joinRange ok11008 ok11264)))))) (joinRange (joinRange (joinRange (joinRange (joinRange ok11520 ok11776) (joinRange ok12032 (joinRange ok12288 ok12544))) (joinRange (joinRange ok12800 (joinRange ok13056 ok13312)) (joinRange ok13568 (joinRange ok13824 ok14080)))) (joinRange (joinRange (joinRange ok14336 ok14592) (joinRange ok14848 (joinRange ok15104 ok15360))) (joinRange (joinRange ok15616 (joinRange ok15872 ok16128)) (joinRange ok16384 (joinRange ok16640 ok16896))))) (joinRange (joinRange (joinRange (joinRange ok17152 ok17408) (joinRange ok17664 (joinRange ok17920 ok18176))) (joinRange (joinRange ok18432 (joinRange ok18688 ok18944)) (joinRange ok19200 (joinRange ok19456 ok19712)))) (joinRange (joinRange (joinRange ok19968 (joinRange ok20224 ok20480)) (joinRange ok20736 (joinRange ok20992 ok21248))) (joinRange (joinRange ok21504 (joinRange ok21760 ok22016)) (joinRange ok22272 (joinRange ok22528 ok22784))))))) (joinRange (joinRange (joinRange (joinRange (joinRange (joinRange ok23040 ok23296) (joinRange ok23552 (joinRange ok23808 ok24064))) (joinRange (joinRange ok24320 (joinRange ok24576 ok24832)) (joinRange ok25088 (joinRange ok25344 ok25600)))) (joinRange (joinRange (joinRange ok25856 ok26112) (joinRange ok26368 (joinRange ok26624 ok26880))) (joinRange (joinRange ok27136 (joinRange ok27392 ok27648)) (joinRange ok27904 (joinRange ok28160 ok28416))))) (joinRange (joinRange (joinRange (joinRange ok28672 ok28928) (joinRange ok29184 (joinRange ok29440 ok29696))) (joinRange (joinRange ok29952 (joinRange ok30208 ok30464)) (joinRange ok30720 (joinRange ok30976 ok31232)))) (joinRange (joinRange (joinRange ok31488 (joinRange ok31744 ok32000)) (joinRange ok32256 (joinRange ok32512 ok32768))) (joinRange (joinRange ok33024 (joinRange ok33280 ok33536)) (joinRange ok33792 (joinRange ok34048 ok34304)))))) (joinRange (joinRange (joinRange (joinRange (joinRange ok34560 ok34816) (joinRange ok35072 (joinRange ok35328 ok35584))) (joinRange (joinRange ok35840 (joinRange ok36096 ok36352)) (joinRange ok36608 (joinRange ok36864 ok37120)))) (joinRange (joinRange (joinRange ok37376 ok37632) (joinRange ok37888 (joinRange ok38144 ok38400))) (joinRange (joinRange ok38656 (joinRange ok38912 ok39168)) (joinRange ok39424 (joinRange ok39680 ok39936))))) (joinRange (joinRange (joinRange (joinRange ok40192 ok40448) (joinRange ok40704 (joinRange ok40960 ok41216))) (joinRange (joinRange ok41472 (joinRange ok41728 ok41984)) (joinRange ok42240 (joinRange ok42496 ok42752)))) (joinRange (joinRange (joinRange ok43008 (joinRange ok43264 ok43520)) (joinRange ok43776 (joinRange ok44032 ok44288))) (joinRange (joinRange ok44544 (joinRange ok44800 ok45056)) (joinRange ok45312 (joinRange ok45568 ok45824)))))))) (joinRange (joinRange (joinRange (joinRange (joinRange (joinRange (joinRange ok46080 ok46336) (joinRange ok46592 (joinRange ok46848 ok47104))) (joinRange (joinRange ok47360 (joinRange ok47616 ok47872)) (joinRange ok48128 (joinRange ok48384 ok48640)))) (joinRange (joinRange (joinRange ok48896 ok49152) (joinRange ok49408 (joinRange ok49664 ok49920))) (joinRange (joinRange ok50176 (joinRange ok50432 ok50688)) (joinRange ok50944 (joinRange ok51200 ok51456))))) (joinRange (joinRange (joinRange (joinRange ok51712 ok51968) (joinRange ok52224 (joinRange ok52480 ok52736))) (joinRange (joinRange ok52992 (joinRange ok53248 ok53504)) (joinRange ok53760 (joinRange ok54016 ok54272)))) (joinRange (joinRange (joinRange ok54528 (joinRange ok54784 ok55040)) (joinRange ok55296 (joinRange ok55552 ok55808))) (joinRange (joinRange ok56064 (joinRange ok56320 ok56576)) (joinRange ok56832 (joinRange ok57088 ok57344)))))) (joinRange (joinRange (joinRange (joinRange (joinRange ok57600 ok57856) (joinRange ok58112 (joinRange ok58368 ok58624))) (joinRange (joinRange ok58880 (joinRange ok59136 ok59392)) (joinRange ok59648 (joinRange ok59904 ok60160)))) (joinRange (joinRange (joinRange ok60416 ok60672) (joinRange ok60928 (joinRange ok61184 ok61440))) (joinRange (joinRange ok61696 (joinRange ok61952 ok62208)) (joinRange ok62464 (joinRange ok62720 ok62976))))) (joinRange (joinRange (joinRange (joinRange ok63232 ok63488) (joinRange ok63744 (joinRange ok64000 ok64256))) (joinRange (joinRange ok64512 (joinRange ok64768 ok65024)) (joinRange ok65280 (joinRange ok65536 ok65792)))) (joinRange (joinRange (joinRange ok66048 (joinRange ok66304 ok66560)) (joinRange ok66816 (joinRange ok67072 ok67328))) (joinRange (joinRange ok67584 (joinRange ok67840 ok68096)) (joinRange ok68352 (joinRange ok68608 ok68864))))))) (joinRange (joinRange (joinRange (joinRange (joinRange (joinRange ok69120 ok69376) (joinRange ok69632 (joinRange ok69888 ok70144))) (joinRange (joinRange ok70400 (joinRange ok70656 ok70912)) (joinRange ok71168 (joinRange ok71424 ok71680)))) (joinRange (joinRange (joinRange ok71936 ok72192) (joinRange ok72448 (joinRange ok72704 ok72960))) (joinRange (joinRange ok73216 (joinRange ok73472 ok73728)) (joinRange ok73984 (joinRange ok74240 ok74496))))) (joinRange (joinRange (joinRange (joinRange ok74752 ok75008) (joinRange ok75264 (joinRange ok75520 ok75776))) (joinRange (joinRange ok76032 (joinRange ok76288 ok76544)) (joinRange ok76800 (joinRange ok77056 ok77312)))) (joinRange (joinRange (joinRange ok77568 (joinRange ok77824 ok78080)) (joinRange ok78336 (joinRange ok78592 ok78848))) (joinRange (joinRange ok79104 (joinRange ok79360 ok79616)) (joinRange ok79872 (joinRange ok80128 ok80384)))))) (joinRange (joinRange (joinRange (joinRange (joinRange ok80640 ok80896) (joinRange ok81152 (joinRange ok81408 ok81664))) (joinRange (joinRange ok81920 (joinRange ok82176 ok82432)) (joinRange ok82688 (joinRange ok82944 ok83200)))) (joinRange (joinRange (joinRange ok83456 (joinRange ok83712 ok83968)) (joinRange ok84224 (joinRange ok84480 ok84736))) (joinRange (joinRange ok84992 (joinRange ok85248 ok85504)) (joinRange ok85760 (joinRange ok86016 ok86272))))) (joinRange (joinRange (joinRange (joinRange ok86528 ok86784) (joinRange ok87040 (joinRange ok87296 ok87552))) (joinRange (joinRange ok87808 (joinRange ok88064 ok88320)) (joinRange ok88576 (joinRange ok88832 ok89088)))) (joinRange (joinRange (joinRange ok89344 (joinRange ok89600 ok89856)) (joinRange ok90112 (joinRange ok90368 ok90624))) (joinRange (joinRange ok90880 (joinRange ok91136 ok91392)) (joinRange ok91648 (joinRange ok91904 ok92160)))))))))
+theorem range000 : rangeOK (fun i => register (Fields3.view000 G) 3 i (sectorLookup.read i)) 2541 94840 := by
+  intro i hl hu; exact Fields3.project000 _ _ _ (coverage i hl hu)
+namespace D000
+theorem jet : sampleJet canonicalPrograms (leafInput leaf centre) dirs = .ok endpointResult :=
+  jet_of_registers range000
+end D000
+theorem range001 : rangeOK (fun i => register (Fields3.view001 G) 3 i (sectorLookup.read i)) 2541 94840 := by
+  intro i hl hu; exact Fields3.project001 _ _ _ (coverage i hl hu)
+namespace D001
+theorem jet : sampleJet canonicalPrograms (leafInput leaf centre) dirs = .ok endpointResult :=
+  jet_of_registers range001
+end D001
+theorem range002 : rangeOK (fun i => register (Fields3.view002 G) 3 i (sectorLookup.read i)) 2541 94840 := by
+  intro i hl hu; exact Fields3.project002 _ _ _ (coverage i hl hu)
+namespace D002
+theorem jet : sampleJet canonicalPrograms (leafInput leaf centre) dirs = .ok endpointResult :=
+  jet_of_registers range002
+end D002
+theorem range011 : rangeOK (fun i => register (Fields3.view011 G) 3 i (sectorLookup.read i)) 2541 94840 := by
+  intro i hl hu; exact Fields3.project011 _ _ _ (coverage i hl hu)
+namespace D011
+theorem jet : sampleJet canonicalPrograms (leafInput leaf centre) dirs = .ok endpointResult :=
+  jet_of_registers range011
+end D011
+theorem range012 : rangeOK (fun i => register (Fields3.view012 G) 3 i (sectorLookup.read i)) 2541 94840 := by
+  intro i hl hu; exact Fields3.project012 _ _ _ (coverage i hl hu)
+namespace D012
+theorem jet : sampleJet canonicalPrograms (leafInput leaf centre) dirs = .ok endpointResult :=
+  jet_of_registers range012
+end D012
+theorem range022 : rangeOK (fun i => register (Fields3.view022 G) 3 i (sectorLookup.read i)) 2541 94840 := by
+  intro i hl hu; exact Fields3.project022 _ _ _ (coverage i hl hu)
+namespace D022
+theorem jet : sampleJet canonicalPrograms (leafInput leaf centre) dirs = .ok endpointResult :=
+  jet_of_registers range022
+end D022
+theorem range111 : rangeOK (fun i => register (Fields3.view111 G) 3 i (sectorLookup.read i)) 2541 94840 := by
+  intro i hl hu; exact Fields3.project111 _ _ _ (coverage i hl hu)
+namespace D111
+theorem jet : sampleJet canonicalPrograms (leafInput leaf centre) dirs = .ok endpointResult :=
+  jet_of_registers range111
+end D111
+theorem range112 : rangeOK (fun i => register (Fields3.view112 G) 3 i (sectorLookup.read i)) 2541 94840 := by
+  intro i hl hu; exact Fields3.project112 _ _ _ (coverage i hl hu)
+namespace D112
+theorem jet : sampleJet canonicalPrograms (leafInput leaf centre) dirs = .ok endpointResult :=
+  jet_of_registers range112
+end D112
+theorem range122 : rangeOK (fun i => register (Fields3.view122 G) 3 i (sectorLookup.read i)) 2541 94840 := by
+  intro i hl hu; exact Fields3.project122 _ _ _ (coverage i hl hu)
+namespace D122
+theorem jet : sampleJet canonicalPrograms (leafInput leaf centre) dirs = .ok endpointResult :=
+  jet_of_registers range122
+end D122
+theorem range222 : rangeOK (fun i => register (Fields3.view222 G) 3 i (sectorLookup.read i)) 2541 94840 := by
+  intro i hl hu; exact Fields3.project222 _ _ _ (coverage i hl hu)
+namespace D222
+theorem jet : sampleJet canonicalPrograms (leafInput leaf centre) dirs = .ok endpointResult :=
+  jet_of_registers range222
+end D222
+end SectorJet.Hulla8a9abe8f08f495e4ccbJoint
